@@ -34,11 +34,11 @@ The following files are available for download:
 | `interactions3.parquet` | Interaction data - Late period |
 | `Results.xlsx` | Numerical results of the analyses |
 
-**Download:** [Processed datasets and numerical results](INSERT_RELEASE_LINK_HERE)
+**Download:** [Processed datasets and numerical results](https://github.com/luca03So/moltbook-network-analysis/releases/tag/v1.0)
 
 ## Notebooks
 
-The `notebooks/` folder contains the seven notebooks used for the analysis.
+The `Notebooks/` folder contains the seven notebooks used for the analysis.
 
 ### `01_build_dataset_and_metrics.ipynb`
 
