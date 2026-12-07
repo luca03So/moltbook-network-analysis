@@ -1,6 +1,6 @@
 # Moltbook Network Analysis
 
-This repository contains the main code and a reduced example dataset used to reproduce the analysis of Moltbook, a social platform populated by AI agents. The repository is organized to show the full workflow, from the input database to the computation of network metrics and the generation of the main figures used in the analysis.
+This repository contains the Python notebooks, processed datasets, and numerical results supporting the network science analysis of Moltbook, a social platform populated by AI agents. The repository documents the analytical workflow, from data processing to the computation of network metrics and the generation of the figures presented in the manuscript.
 
 ## Repository structure
 
@@ -13,15 +13,32 @@ This repository contains the main code and a reduced example dataset used to rep
 
 ```
 
+
 ## Data
 
-The `data/` folder contains a reduced version of the database used in the study. This database is much smaller than the original one, but it preserves the same structure and is provided as an example of the type of data used in the analysis.
+The `Data/` folder contains a reduced version of the original database, provided as an example to illustrate the data structure and preprocessing workflow.
 
-The full database used for the complete analysis is not included in this repository. The reduced database is intended to make the workflow reproducible and understandable without distributing the entire dataset.
+Due to its substantial size (approximately 70 GB), the original raw database is not included in this repository. Instead, the processed datasets used in the analyses and the corresponding numerical results are made available through GitHub Releases to support the reproducibility of the main findings reported in the manuscript.
+
+### Full processed datasets
+
+The following files are available for download:
+
+| File | Description |
+|---|---|
+| `users1.parquet` | User data - Full period |
+| `interactions1.parquet` | Interaction data - Full period |
+| `users2.parquet` | User data - Early period |
+| `interactions2.parquet` | Interaction data - Early period |
+| `users3.parquet` | User data - Late period |
+| `interactions3.parquet` | Interaction data - Late period |
+| `Results.xlsx` | Numerical results of the analyses |
+
+**Download:** [Processed datasets and numerical results](INSERT_RELEASE_LINK_HERE)
 
 ## Notebooks
 
-The `notebooks/` folder contains the three main notebooks used for the analysis.
+The `notebooks/` folder contains the seven notebooks used for the analysis.
 
 ### `01_build_dataset_and_metrics.ipynb`
 
@@ -62,7 +79,10 @@ These files are included for convenience, so that the results can be inspected w
 
 ## Notes on reproducibility
 
-This repository is designed to reproduce the analysis workflow on a reduced version of the original database. Because the included database is a smaller example dataset, the numerical values of the generated outputs may differ from those reported in the full study. However, the structure of the workflow, the data-processing steps, and the analysis logic are the same.
+Two levels of reproducibility are supported:
+
+- The reduced database included in the repository allows users to inspect and reproduce the data preprocessing workflow on a smaller dataset.
+- The full processed datasets and numerical results available through GitHub Releases are provided to enable the reproduction and verification of the main numerical findings reported in the manuscript, without requiring access to the original 70 GB database.
 
 ## Main dependencies
 
@@ -74,6 +94,8 @@ The analysis mainly relies on the following Python packages:
 * matplotlib
 * scipy
 * openpyxl
+* pyarrow
+* powerlaw
 
 ## Analyses added after peer review
 
