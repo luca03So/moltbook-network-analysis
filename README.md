@@ -84,6 +84,12 @@ Two levels of reproducibility are supported:
 - The reduced database included in the repository allows users to inspect and reproduce the data preprocessing workflow on a smaller dataset.
 - The full processed datasets and numerical results available through GitHub Releases are provided to enable the reproduction and verification of the main numerical findings reported in the manuscript, without requiring access to the original 70 GB database.
 
+### Running the notebooks with the released data
+
+To reproduce the analyses without the original database, download the Parquet files and `Results.xlsx` from GitHub Releases and place them in the notebooks' working directory. Update the input file paths in the notebooks accordingly.
+
+Notebook 01 illustrates the preprocessing workflow and can be skipped when using the released data. Notebooks 02 and 07 use `Results.xlsx`, while notebooks 03 and 04 use the corresponding Parquet files (`1` for Full, `2` for Early, and `3` for Late). Notebook 05 uses `interactions1.parquet` and generates `RobustezzaNoIsolati.xlsx`, which is required by notebook 06 together with `Results.xlsx`.
+
 ## Main dependencies
 
 The analysis mainly relies on the following Python packages:
